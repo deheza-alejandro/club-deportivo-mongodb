@@ -8,7 +8,7 @@
 
 👋 Dado el siguiente esquema de datos implementado en un RDBMS:
 
-![der-1](images/der-1.png)
+<img src="images/der-1.png" alt="der-1" width="50%">
 
 Con los siguientes datos de ejemplo:
 
@@ -91,7 +91,7 @@ Luego de insertar los datos del ejemplo en la/las colecciones definidas, realiza
 
 6. Obtener todos los documentos con todos sus atributos donde en las cuotas su vencimiento sea “10/02/2014”.
 
-    <img src="images/crud-6.png" alt="crud-6" width="70%">
+    <img src="images/crud-6.png" alt="crud-6" width="80%">
 
 7. Obtener el nro de socio, nombre, apellido, dni y deportes de todos los documentos con todos sus atributos donde las cuotas cuyo vencimiento sea “10/02/2014”.
 
@@ -101,7 +101,7 @@ Luego de insertar los datos del ejemplo en la/las colecciones definidas, realiza
 
 8. Obtener los documentos de la colección que contenga los socios cuyo apellido comienza con ‘B’.
 
-    <img src="images/crud-8.png" alt="crud-8" width="50%">
+    <img src="images/crud-8.png" alt="crud-8" width="60%">
 
 9. Obtener los datos en formato organizado (pretty) de los documentos cuyo nro de socio >3 y la fecha de emisión de la cuota sea mayor o igual a “01/01/2014”.
 
@@ -194,4 +194,4 @@ Se requiere:
 <br>
 
 Se pueden ver todas las consultas realizadas en el siguiente
-[archivo](consultas-mongodb.txt)
+[archivo](consultas.mongodb.js)
