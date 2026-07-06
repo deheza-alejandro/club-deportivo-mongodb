@@ -1,4 +1,4 @@
-# Club deportivo - MongoDB: Modelado orientado a documentos, CRUD y Aggregation Framework
+# 🎾 Club deportivo: Modelado orientado a documentos (NoSQL)
 
 <div align="center">
   <img src="https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
