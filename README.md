@@ -23,13 +23,13 @@ Con los siguientes datos de ejemplo:
 
 <br>
 
-# Modelado (Enunciado detallado + Resolución)
+## Modelado (Enunciado detallado + Resolución)
 
 Modelizar en MongoDB (BD Documental) las colecciones necesarias para contener la siguiente información:
 
 - Nro. de Socio, nombre, apellido y dni de los socios, con toda la información de sus cuotas pagas e impagas y los deportes que practica.
 
-## Resolución
+### Resolución
 Teniendo en cuenta las consultas que se van a realizar despues, opté por almacenar los datos de los socios en una única colección, ya que se evita el uso de `$lookup`. Al embeber las cuotas y los deportes dentro del documento del socio, es posible recuperar toda la informacion de un socio en una sola consulta.
 
 ```mermaid
@@ -67,7 +67,7 @@ flowchart TD
 
 <br>
 
-# CRUD (Enunciado detallado + Resolución)
+## CRUD (Enunciado detallado + Resolución)
 
 Luego de insertar los datos del ejemplo en la/las colecciones definidas, realizar las siguientes operaciones:
 
@@ -157,7 +157,7 @@ Luego de insertar los datos del ejemplo en la/las colecciones definidas, realiza
 
 <br>
 
-# Aggregation Framework (Enunciado detallado + Resolución)
+## Aggregation Framework (Enunciado detallado + Resolución)
 
 > 📌 **Aclaración:** Cuando se pide basarce en el punto anterior, implica utilizar la misma sentencia y continuar agregando cláusulas para resolver el punto
 
