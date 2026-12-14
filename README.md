@@ -4,6 +4,8 @@
   <img src="https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
 </div>
 
+Migración de un modelo relacional de club deportivo a MongoDB documental, con CRUD y Aggregation Framework.
+
 <br>
 
 👋 Dado el siguiente esquema de datos implementado en un RDBMS:
@@ -28,7 +30,7 @@ Modelizar en MongoDB (BD Documental) las colecciones necesarias para contener la
 - Nro. de Socio, nombre, apellido y dni de los socios, con toda la información de sus cuotas pagas e impagas y los deportes que practica.
 
 ## Resolución
-Teniendo en cuenta las consultas que se van a realizar despues, opté por almacenar los datos de los socios en una única colección, ya que se evita el uso de `$lookup`. Al embeber las cuotas y los deportes dentro del documento del socio, es posible recuperar toda la informacion de un socio en una sola lectura de disco.
+Teniendo en cuenta las consultas que se van a realizar despues, opté por almacenar los datos de los socios en una única colección, ya que se evita el uso de `$lookup`. Al embeber las cuotas y los deportes dentro del documento del socio, es posible recuperar toda la informacion de un socio en una sola consulta.
 
 ```mermaid
 flowchart TD
@@ -195,3 +197,15 @@ Se requiere:
 
 Se pueden ver todas las consultas realizadas en el siguiente
 [archivo](consultas.mongodb.js)
+
+## Versiones utilizadas
+
+> **MongoDB** 7.0.14 y **mongosh** 2.3.1.
+
+## Cómo ejecutarlo
+
+1. Iniciar un servidor MongoDB local.
+2. Conectarse con un shell compatible y utilizar la base `db1`, que el script selecciona al inicio.
+3. Partir de `db1` vacía o sin datos de una ejecución anterior: el archivo incluye los inserts iniciales y, si se lo vuelve a ejecutar sobre la misma base, duplicará documentos y cuotas.
+4. Ejecutar el archivo completo, en orden, por ejemplo con `load("consultas.mongodb.js")`.
+5. No ejecutar las consultas de forma aislada ni fuera de orden: las agregaciones del final dependen de las modificaciones realizadas en los puntos 12 y 15 a 19 del CRUD.
