@@ -133,7 +133,7 @@ db.socios.aggregate([
 
 El detalle de las 19 operaciones CRUD y las 7 agregaciones (enunciado,
 código y captura de ejecución) está en
-[Consultas realizadas](docs/consultas.md). Todas pueden ejecutarse desde
+[Consultas realizadas](docs/queries.md). Todas pueden ejecutarse desde
 [`consultas.mongodb.js`](consultas.mongodb.js).
 
 ## Stack tecnológico
