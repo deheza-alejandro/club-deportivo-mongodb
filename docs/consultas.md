@@ -275,7 +275,7 @@ db.socios.updateMany(
 ## Aggregation Framework
 
 > [!NOTE]
-> cuando se pide basarse en el punto anterior, se utiliza la misma sentencia y se
+> Cuando se pide basarse en el punto anterior, se utiliza la misma sentencia y se
 > continúan agregando etapas para resolver el nuevo punto.
 
 ### 1. Total de ingresos por deporte
